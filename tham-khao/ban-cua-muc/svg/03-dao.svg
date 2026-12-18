@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="440" viewBox="0 0 300 440">
+<title>Đào • Vũ công</title>
+<g fill="none" stroke="#161c2e" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+ <path id="legs" d="M164 267Q168 331 142 381M164 267Q208 274 231 301L194 337" stroke-width="16"/>
+ <g id="shoes" stroke-width="5" fill="#161c2e">
+  <path d="M132 371l21 6 2 21h-54q-1-14 15-19Z"/>
+  <path d="M101 398h54" stroke="#ff6387" stroke-width="7"/>
+  <g transform="translate(195 336) rotate(49)">
+   <path d="M-11-7H9q8 7 22 9 11 1 11 18h-56Z"/>
+   <path d="M-14 20h56" stroke="#ff6387" stroke-width="7"/>
+  </g>
+ </g>
+ <path id="body" d="M137 166Q126 215 164 267" stroke-width="21"/>
+ <g id="arms">
+  <path d="M137 196Q95 246 50 205M139 195Q205 243 242 151"/>
+  <path d="M50 205l-6-4m198-50 2-5" stroke-width="23"/>
+  <path d="M42 202l-17-3m20 3-9-16m207-41-3-22m5 22 14-18" stroke-width="8"/>
+  <path d="M57 201l-9 14m181-58 16 7" stroke="#ff6387" stroke-width="6"/>
+ </g>
+ <g id="head" transform="rotate(-12 138 117)">
+  <g id="buns" fill="#161c2e">
+   <circle cx="78" cy="61" r="30" stroke="none"/>
+   <circle cx="198" cy="61" r="30" stroke="none"/>
+   <path d="M76 87l30-26m65 0 29 26" stroke="#ff6387" stroke-width="11"/>
+  </g>
+  <circle cx="138" cy="117" r="62" fill="#161c2e" stroke="none"/>
+  <path d="M111 107v19m31-19v19" stroke="#fff" stroke-width="10"/>
+  <path d="M91 135h9m53 0h9" stroke="#ff7897" stroke-width="5"/>
+  <g transform="translate(178 79)" fill="#ff6387" stroke="none">
+   <circle cx="0" cy="-10" r="7.5"/><circle cx="10" cy="-3" r="7.5"/><circle cx="6" cy="8" r="7.5"/>
+   <circle cx="-6" cy="8" r="7.5"/><circle cx="-10" cy="-3" r="7.5"/><circle r="5" fill="white"/>
+  </g>
+ </g>
+ <path id="heart" transform="rotate(-14 40 145)" fill="#ff6387" stroke="none" d="M40 161Q12 139 26 131q8-5 14 4 7-9 15-4 13 9-15 30Z"/>
+</g>
+</svg>

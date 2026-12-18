@@ -1,0 +1,60 @@
+{
+  "id": "01",
+  "title": "Ba có ăn hành không?",
+  "beats": [
+    {
+      "shot": "01.01",
+      "role": "Kể",
+      "text": "Con gái bạn có một thói quen rất lạ.",
+      "frames": 61,
+      "motionFrames": 61,
+      "fx": [],
+      "captionFrames": 61
+    },
+    {
+      "shot": "01.02",
+      "role": "Kể",
+      "text": "Trước mỗi chuyện quan trọng, nó đều hỏi…",
+      "frames": 58,
+      "motionFrames": 58,
+      "fx": [
+        "paper@0.27"
+      ],
+      "read": "Trước mỗi chuyện quan trọng, nó đều hỏi",
+      "captionFrames": 58
+    },
+    {
+      "shot": "01.03",
+      "role": "Bông",
+      "text": "Ba có ăn hành không?",
+      "frames": 40,
+      "motionFrames": 40,
+      "fx": [],
+      "captionFrames": 40
+    },
+    {
+      "shot": "01.04",
+      "role": "Kể",
+      "text": "Tối nay, nó hỏi đến mười một lần.",
+      "frames": 69,
+      "motionFrames": 69,
+      "fx": [
+        "tick@0.2",
+        "tick@0.66",
+        "tick@1.08"
+      ],
+      "captionFrames": 69
+    },
+    {
+      "shot": "01.05",
+      "role": "Kể",
+      "text": "Đến lần thứ mười hai, nó mới dám khóc.",
+      "frames": 70,
+      "motionFrames": 70,
+      "fx": [
+        "pulse@0.1"
+      ],
+      "captionFrames": 67
+    }
+  ]
+}

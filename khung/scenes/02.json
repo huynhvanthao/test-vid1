@@ -1,0 +1,17 @@
+{
+  "id": "02",
+  "title": "Câu đáp",
+  "bpm": 0,
+  "beats": [
+    {
+      "role": "Mực",
+      "text": "Thiệt hả? Con gái ba giỏi quá vậy!",
+      "fx": [],
+      "frames": 97,
+      "motionFrames": 82,
+      "captionFrames": 69,
+      "shot": "02.01",
+      "read": "Thiệt hả? Con gái ba... giỏi quá vậy!"
+    }
+  ]
+}

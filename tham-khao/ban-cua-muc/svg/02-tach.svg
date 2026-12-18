@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="440" viewBox="0 0 300 440">
+<title>Tách • Nhiếp ảnh gia</title>
+<g fill="none" stroke="#161c2e" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+ <path id="legs" d="M139 271Q105 307 83 381M139 271l46 53 17 59" stroke-width="16"/>
+ <g id="shoes" stroke-width="5" fill="#161c2e">
+  <path d="M73 372l20 6 2 20H42q1-14 13-16Z M190 378l21-6 14 8q19 2 17 18h-53Z"/>
+  <path d="M42 398h53m94 0h53" stroke="#32b6fd" stroke-width="7"/>
+ </g>
+ <path id="body" stroke-width="21" d="M150 168Q139 204 139 271"/>
+ <g id="arms">
+  <path d="M146 200Q99 194 79 239L128 234M146 200Q211 192 237 230L195 236"/>
+ </g>
+ <g id="strap" stroke-width="6" stroke="#32b6fd">
+  <path d="M135 180l-9 46m38-48 25 49"/>
+ </g>
+ <g id="head" transform="rotate(11 154 117)">
+  <circle cx="154" cy="117" r="62" fill="#161c2e" stroke="none"/>
+  <path d="M145 123v19m31-19v19" stroke="white" stroke-width="10"/>
+  <g id="beanie" stroke-width="5">
+   <path fill="#32b6fd" d="M87 91q0-69 61-66 56 2 69 66Z"/>
+   <path d="M112 77q5-28 25-39m44 35q-2-20-18-33" stroke-width="4"/>
+   <path fill="#54c6ff" d="M83 80q57-11 132-4 9 1 9 10v12q0 8-9 7-68-7-132 4-8 1-8-8V90q0-8 8-10Z"/>
+   <path d="M91 91v7m11-9v7m11-8v7" stroke-width="4"/>
+   <rect x="170" y="82" width="29" height="23" rx="4" fill="#161c2e" stroke="none"/>
+   <path d="M177 97l6-7 4 5 3-3 3 4" stroke="#fff" stroke-width="3"/>
+  </g>
+ </g>
+ <g id="camera" transform="rotate(-6 160 233)" stroke-width="5">
+  <path fill="#32b6fd" d="M116 254v-43h20l7-11h31l6 11h23v43Z"/>
+  <rect x="116" y="217" width="87" height="37" rx="5" fill="#161c2e"/>
+  <path d="M120 251h79" stroke="#54c6ff"/>
+  <circle cx="159" cy="233" r="22" fill="#54c6ff"/>
+  <circle cx="159" cy="233" r="14" fill="#161c2e" stroke="#161c2e"/>
+  <path d="M151 232q1-6 7-7" stroke="white" stroke-width="4"/>
+  <path d="M186 224h6" stroke="white" stroke-width="4"/>
+ </g>
+ <path id="hands" d="M115 238l5-5m83-3-3 6" stroke-width="23"/>
+ <path id="flash" d="M235 170l13-11m-9 26 19-2m-37-21 4-15" stroke="#32b6fd" stroke-width="6"/>
+</g>
+</svg>

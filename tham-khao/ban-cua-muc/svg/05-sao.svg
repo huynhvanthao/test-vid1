@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="440" viewBox="0 0 300 440">
+<title>Sao • Pháp sư</title>
+<g fill="none" stroke="#161c2e" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+ <path id="legs" d="M138 274Q109 317 96 380M138 274Q162 317 180 380" stroke-width="16"/>
+ <g id="shoes" fill="#161c2e" stroke-width="5">
+  <path d="M84 372l22 4 2 22H54q-1-15 15-17Z M169 376l21-5q6 8 20 9 14 2 14 18h-55Z"/>
+  <path d="M54 398h54m61 0h55" stroke="#a277fd" stroke-width="7"/>
+ </g>
+ <path id="body" d="M129 183Q139 217 138 274" stroke-width="21"/>
+ <g id="arms">
+  <path d="M134 212Q95 214 76 249L107 278M134 212Q179 266 239 227"/>
+  <path d="M106 278l2 2m130-53 7-2" stroke-width="23"/>
+  <path d="M243 225l21-7m-21 7 3-12" stroke-width="8"/>
+  <path d="M91 274l11-12m116-33 6 15" stroke="#a277fd" stroke-width="7"/>
+ </g>
+ <g id="collar" stroke-width="5">
+  <path d="M131 217Q96 202 85 178h88q-5 20-42 39Z" fill="#a277fd"/>
+  <path d="M132 198l12 13-12 14-12-14Z" fill="#d3bbff"/>
+ </g>
+ <g id="head" transform="rotate(-8 128 134)">
+  <circle cx="128" cy="134" r="62" fill="#161c2e" stroke="none"/>
+  <path d="M133 133v19m31-19v19" stroke="#fff" stroke-width="10"/>
+  <g id="hat" stroke-width="5">
+   <path d="M66 105Q80 68 112 42L76 34Q101 11 144 24q14 4 24 30l23 54Z" fill="#a277fd"/>
+   <path d="M80 78q42-8 99 1l10 23H70Z" fill="#161c2e"/>
+   <path d="M36 104Q124 82 216 106q17 5 1 13-88-12-179-2-20-5-2-13Z" fill="#b798ff"/>
+   <path d="M140 43a17 17 0 1 0 17 20q-22 4-17-20" fill="white" stroke="none"/>
+  </g>
+ </g>
+ <g id="magic" stroke="#a277fd" stroke-width="5">
+  <path d="M241 127q6 32 33 37-27 6-33 36-6-30-33-36 27-5 33-37Z" fill="#b798ff" stroke="#161c2e"/>
+  <path d="M241 154v20m-7-10h14" stroke="white" stroke-width="4"/>
+  <path d="M270 110v17m-8-9h16m-67 75v12m-6-6h12M46 161v20m-10-10h20"/>
+ </g>
+</g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 440" width="300" height="440">
+<title>Mực • Bóng đen</title>
+<g fill="none" stroke="#161c2e" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+ <path id="legs" d="M164 264Q152 294 112 324l-14 61M164 264Q166 325 205 381" stroke-width="16"/>
+ <g id="shoes" stroke-width="5">
+  <path fill="#161c2e" d="M90 373l20 6 2 20H63q-9-18 27-26zM191 376l18-9q6 8 29 8 12 1 14 11l-47 14z"/>
+  <path stroke="#14c6ac" stroke-width="7" d="M63 399h49m93 0 47-13"/>
+ </g>
+ <path id="body" d="M145 156Q141 208 164 265" stroke-width="21"/>
+ <g id="arms">
+  <path d="M146 191Q111 239 62 213L78 125M147 193Q176 201 196 238L253 217"/>
+  <path stroke-width="23" d="M253 217l6-4M78 125l2-8"/>
+  <path stroke-width="8" d="M260 213l2-20m-4 19-10-12"/>
+  <path d="M241 215l5 11" stroke="#14c6ac" stroke-width="6"/>
+ </g>
+ <g id="head" transform="rotate(-14 140 109)">
+  <circle cx="140" cy="109" r="62" fill="#161c2e" stroke="none"/>
+  <path d="M144 102v19m31-19v19" stroke="#fff" stroke-width="10"/>
+  <path d="M72 114V99a68 68 0 0 1 136 0v15" stroke-width="10"/>
+  <path d="M77 70a70 70 0 0 1 126 0" stroke="#14c6ac" stroke-width="6"/>
+  <g fill="#21d9ba" stroke-width="5">
+   <rect x="57" y="91" width="32" height="56" rx="14"/>
+   <rect x="194" y="91" width="26" height="56" rx="12"/>
+   <path d="M68 108v21m141-20v19" stroke-width="4"/>
+  </g>
+ </g>
+ <g id="music" fill="#14b6a0" stroke="#14b6a0" stroke-width="5">
+  <path fill="none" d="M244 124l-4-35 25-11 5 34M242 96l23-10"/>
+  <ellipse cx="238" cy="125" rx="7" ry="5" transform="rotate(-20 238 125)"/>
+  <ellipse cx="264" cy="114" rx="7" ry="5" transform="rotate(-20 264 114)"/>
+  <path d="M33 101l5-30 9 12"/>
+  <ellipse cx="27" cy="101" rx="7" ry="5"/>
+ </g>
+</g>
+</svg>

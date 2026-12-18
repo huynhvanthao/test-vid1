@@ -1,0 +1,23 @@
+{
+  "name": "vu-tru-muc-vay-thoi-gian",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "prepare:local": "node tools/prepare.mjs",
+    "audio": "node tools/audio.mjs",
+    "check": "node tools/check.mjs && hyperframes lint .",
+    "preview": "node tools/prepare.mjs && hyperframes preview",
+    "setup:browser": "hyperframes browser ensure",
+    "build": "npm run audio && npm run check && hyperframes render . --fps 30 --workers 4 --strict --output out/vay-thoi-gian-v3.mp4",
+    "render": "npm run build",
+    "scene": "node tools/one.mjs",
+    "climax": "node tools/one.mjs climax"
+  },
+  "devDependencies": {
+    "gsap": "3.15.1",
+    "hyperframes": "0.10.41"
+  }
+}

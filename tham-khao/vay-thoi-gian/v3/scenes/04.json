@@ -1,0 +1,96 @@
+{
+  "id": "04",
+  "title": "Có mười lăm phút thôi mà",
+  "beats": [
+    {
+      "role": "Kể",
+      "text": "Rồi cứ thiếu tí thời gian là bạn bấm. Ngủ thêm tí. Chơi thêm tí. Xem nốt tập này.",
+      "fx": [
+        "borrow@0.3",
+        "tap@1.02",
+        "tap@1.39",
+        "tap@1.73",
+        "tap@2",
+        "tap@2.25"
+      ],
+      "frames": 131,
+      "motionFrames": 131,
+      "captionFrames": 131,
+      "shot": "04.01"
+    },
+    {
+      "role": "Kể",
+      "text": "Hết năm lớp mười hai, bạn bấm chín mươi sáu lần.",
+      "fx": [
+        "swipe@0.28"
+      ],
+      "frames": 80,
+      "motionFrames": 80,
+      "captionFrames": 80,
+      "shot": "04.02"
+    },
+    {
+      "role": "Kể",
+      "text": "Mỗi lần có mười lăm phút. Cộng lại, tròn một ngày.",
+      "fx": [
+        "clocksum@0.1"
+      ],
+      "frames": 85,
+      "motionFrames": 85,
+      "captionFrames": 85,
+      "shot": "04.03"
+    },
+    {
+      "role": "Kể",
+      "text": "Máy thu lại sáu lần. Mỗi lần, bốn tiếng.",
+      "fx": [],
+      "frames": 72,
+      "motionFrames": 72,
+      "captionFrames": 72,
+      "shot": "04.04",
+      "read": "Máy thu lại sáu lần. Mỗi lần, bốn tiếng."
+    },
+    {
+      "role": "Kể",
+      "text": "Vào những lúc bạn muốn được sống lại nhất.",
+      "fx": [],
+      "frames": 64,
+      "motionFrames": 64,
+      "captionFrames": 64,
+      "shot": "04.05"
+    },
+    {
+      "shot": "04.06",
+      "role": "Linh",
+      "text": "Ông ăn hành không?",
+      "frames": 32,
+      "motionFrames": 32,
+      "fx": [
+        "bowl@0.21"
+      ],
+      "captionFrames": 32
+    },
+    {
+      "shot": "04.07",
+      "role": "Mực",
+      "text": "Tui thà ăn cái tô!",
+      "frames": 37,
+      "motionFrames": 37,
+      "fx": [
+        "rattle@0.15"
+      ],
+      "captionFrames": 37
+    },
+    {
+      "shot": "04.08",
+      "role": "Kể",
+      "text": "Mười hai năm sau, bạn lấy con bé vừa hỏi câu đó.",
+      "frames": 87,
+      "motionFrames": 87,
+      "fx": [
+        "wedding@1.1"
+      ],
+      "captionFrames": 87
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "01",
+  "title": "Tin vui",
+  "bpm": 0,
+  "beats": [
+    {
+      "role": "Bông",
+      "text": "Ba ơi! Cô chọn con hát chính rồi!",
+      "fx": [],
+      "frames": 66,
+      "motionFrames": 66,
+      "captionFrames": 66,
+      "shot": "01.01"
+    }
+  ]
+}

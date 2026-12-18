@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Vũ Trụ Mực — Vay thời gian · V3</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;overflow:hidden;background:#050716}
+#phim,#screen,#screen>svg{display:block;width:1920px;height:1080px;overflow:hidden}
+</style>
+</head>
+<body>
+<main id="phim" data-composition-id="vay-thoi-gian" data-start="0" data-duration="281.53333333333336" data-width="1920" data-height="1080" data-fps="30">
+<div id="screen" class="clip" data-start="0" data-duration="281.53333333333336" data-track-index="0"></div>
+<audio id="mix" class="clip" data-start="0" data-duration="281.53333333333336" data-track-index="1" preload="auto" src="assets/mix.wav"></audio>
+</main>
+<script src="assets/gsap.min.js"></script>
+<script src="assets/film.js"></script>
+<script>
+const clockFilm={get seconds(){return time},set seconds(t){drawTime(t)}}
+const tl=gsap.timeline({paused:true})
+tl.fromTo(clockFilm,{seconds:0},{seconds:filmDuration,duration:filmDuration,ease:"none",lazy:false},0)
+for(const s of film)tl.addLabel("C"+s.id,s.start)
+window.__timelines=window.__timelines||{}
+window.__timelines["vay-thoi-gian"]=tl
+</script>
+</body>
+</html>

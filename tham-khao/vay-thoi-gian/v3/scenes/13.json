@@ -1,0 +1,160 @@
+{
+  "id": "13",
+  "title": "Lần này ba nghe",
+  "beats": [
+    {
+      "shot": "13.01",
+      "role": "Mực",
+      "text": "Ba thà ăn cái tô!",
+      "frames": 38,
+      "motionFrames": 38,
+      "fx": [
+        "wake@0"
+      ],
+      "captionFrames": 38
+    },
+    {
+      "shot": "13.02",
+      "role": "Bông",
+      "text": "Bà ơi… ba về rồi.",
+      "frames": 47,
+      "motionFrames": 47,
+      "fx": [
+        "cloth@0.76"
+      ],
+      "read": "Bà ơi... ba về rồi.",
+      "captionFrames": 44
+    },
+    {
+      "shot": "13.03",
+      "role": "Kể",
+      "text": "Lúc ấy con bé mới khóc.",
+      "frames": 46,
+      "motionFrames": 46,
+      "fx": [],
+      "captionFrames": 46
+    },
+    {
+      "shot": "13.04",
+      "role": "Kể",
+      "text": "Bạn kéo ghế sát giường. Bông nhìn bạn. Chờ câu đầu.",
+      "frames": 86,
+      "motionFrames": 86,
+      "fx": [
+        "cloth@0.12"
+      ],
+      "captionFrames": 86
+    },
+    {
+      "shot": "13.05",
+      "role": "Mực",
+      "text": "Ngủ đi, có con ngồi đây…",
+      "frames": 62,
+      "motionFrames": 62,
+      "fx": [
+        "tune@0.06"
+      ],
+      "read": "Ngủ đi... có con ngồi đây.",
+      "captionFrames": 52
+    },
+    {
+      "shot": "13.06",
+      "role": "Kể",
+      "text": "Bông hát cho bà nghe. Từ đầu đến cuối.",
+      "frames": 76,
+      "motionFrames": 76,
+      "fx": [
+        "hum@0"
+      ],
+      "captionFrames": 72,
+      "read": "Bông hát cho bà nghe. Từ đầu đến cuối."
+    },
+    {
+      "role": "Kể",
+      "text": "Bài hát vừa dứt, mẹ bóp tay bạn hai cái.",
+      "fx": [
+        "pair@0.88"
+      ],
+      "frames": 71,
+      "motionFrames": 71,
+      "captionFrames": 70,
+      "shot": "13.07"
+    },
+    {
+      "role": "Kể",
+      "text": "Lần này, bạn bóp lại ngay.",
+      "fx": [
+        "triple@0.03"
+      ],
+      "frames": 57,
+      "motionFrames": 57,
+      "captionFrames": 51,
+      "shot": "13.08"
+    },
+    {
+      "role": "Kể",
+      "text": "Máy báo bạn đã trả đủ hai mươi bốn giờ.",
+      "fx": [],
+      "frames": 73,
+      "motionFrames": 73,
+      "captionFrames": 73,
+      "shot": "13.09"
+    },
+    {
+      "role": "Kể",
+      "text": "Còn những tiếng con ngồi đợi ba… máy chẳng tính.",
+      "fx": [],
+      "read": "Còn những tiếng con ngồi đợi ba... máy chẳng tính.",
+      "frames": 86,
+      "motionFrames": 86,
+      "captionFrames": 78,
+      "shot": "13.10"
+    },
+    {
+      "role": "Mực",
+      "text": "Bông này. Hồi ấy con kể cho ai đầu tiên vậy?",
+      "fx": [],
+      "frames": 70,
+      "motionFrames": 70,
+      "captionFrames": 69,
+      "shot": "13.11"
+    },
+    {
+      "role": "Bông",
+      "text": "Con gấu. Nhưng mà con cho nó làm ba.",
+      "fx": [],
+      "frames": 76,
+      "motionFrames": 76,
+      "captionFrames": 67,
+      "shot": "13.12"
+    },
+    {
+      "role": "Mực",
+      "text": "Kể lại cho ba nghe được không?",
+      "fx": [],
+      "frames": 57,
+      "motionFrames": 57,
+      "captionFrames": 51,
+      "shot": "13.13"
+    },
+    {
+      "role": "Bông",
+      "text": "Ba ơi! Cô chọn con hát chính rồi!",
+      "fx": [],
+      "frames": 66,
+      "motionFrames": 66,
+      "captionFrames": 66,
+      "shot": "13.14"
+    },
+    {
+      "role": "Mực",
+      "text": "Thiệt hả? Con gái ba giỏi quá vậy!",
+      "fx": [],
+      "frames": 97,
+      "motionFrames": 82,
+      "captionFrames": 69,
+      "shot": "13.15",
+      "read": "Thiệt hả? Con gái ba... giỏi quá vậy!"
+    }
+  ]
+}

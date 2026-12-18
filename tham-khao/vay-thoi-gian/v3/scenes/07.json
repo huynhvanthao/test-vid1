@@ -1,0 +1,115 @@
+{
+  "id": "07",
+  "title": "Sinh nhật năm tuổi · Cây nến để dành",
+  "beats": [
+    {
+      "role": "Kể",
+      "text": "Sinh nhật năm tuổi của Bông. Sáu giờ tối.",
+      "fx": [
+        "tune@0.05"
+      ],
+      "frames": 74,
+      "motionFrames": 74,
+      "captionFrames": 74,
+      "shot": "07.01"
+    },
+    {
+      "role": "Bông",
+      "text": "Ba ơi, thổi chung nha!",
+      "fx": [],
+      "frames": 40,
+      "motionFrames": 40,
+      "captionFrames": 40,
+      "shot": "07.02"
+    },
+    {
+      "role": "Kể",
+      "text": "Bạn gật. Linh thấy cái gật ấy, liền kéo con lại.",
+      "fx": [
+        "charge@0"
+      ],
+      "frames": 93,
+      "motionFrames": 93,
+      "captionFrames": 93,
+      "shot": "07.03"
+    },
+    {
+      "role": "Linh",
+      "text": "Con hỏi ba có ăn hành không, thử coi.",
+      "fx": [],
+      "frames": 69,
+      "motionFrames": 69,
+      "captionFrames": 69,
+      "shot": "07.04"
+    },
+    {
+      "role": "Bông",
+      "text": "Ba có ăn hành không?",
+      "fx": [],
+      "frames": 38,
+      "motionFrames": 38,
+      "captionFrames": 38,
+      "shot": "07.05"
+    },
+    {
+      "role": "Kể",
+      "text": "Bạn gật.",
+      "fx": [],
+      "frames": 28,
+      "motionFrames": 28,
+      "captionFrames": 25,
+      "shot": "07.06"
+    },
+    {
+      "role": "Bông",
+      "text": "Ủa, ba thà ăn cái tô mà…",
+      "fx": [],
+      "read": "Ủa... Ba thà ăn cái tô mà!",
+      "frames": 66,
+      "motionFrames": 66,
+      "captionFrames": 57,
+      "shot": "07.07"
+    },
+    {
+      "role": "Kể",
+      "text": "Bạn bè về hết. Bông ngồi nhặt từng cái mũ giấy.",
+      "fx": [
+        "paper@0.6"
+      ],
+      "frames": 79,
+      "motionFrames": 79,
+      "captionFrames": 79,
+      "shot": "07.08"
+    },
+    {
+      "role": "Bông",
+      "text": "Bốn cây này con thổi rồi. Cây này của ba.",
+      "fx": [],
+      "frames": 84,
+      "motionFrames": 84,
+      "captionFrames": 75,
+      "shot": "07.09",
+      "read": "Bốn cây này con thổi rồi. Cây này, của ba!"
+    },
+    {
+      "role": "Kể",
+      "text": "Mười giờ đêm. Bạn tỉnh lại.",
+      "fx": [
+        "wake@0"
+      ],
+      "frames": 55,
+      "motionFrames": 55,
+      "captionFrames": 55,
+      "shot": "07.10"
+    },
+    {
+      "role": "Kể",
+      "text": "Bông ngủ gục. Trong tay vẫn nắm cây nến số năm.",
+      "fx": [],
+      "frames": 93,
+      "motionFrames": 93,
+      "captionFrames": 84,
+      "shot": "07.11"
+    }
+  ]
+}

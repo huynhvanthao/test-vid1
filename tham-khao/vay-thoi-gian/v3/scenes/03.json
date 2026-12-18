@@ -1,0 +1,102 @@
+{
+  "id": "03",
+  "title": "Thêm tí nữa",
+  "beats": [
+    {
+      "shot": "03.01",
+      "role": "Kể",
+      "text": "Giờ kiểm tra toán. Vay thêm mười lăm phút.",
+      "frames": 71,
+      "motionFrames": 71,
+      "fx": [
+        "borrow@0.65"
+      ],
+      "captionFrames": 71
+    },
+    {
+      "shot": "03.02",
+      "role": "Kể",
+      "text": "Bạn tìm được x chưa?",
+      "frames": 36,
+      "motionFrames": 36,
+      "fx": [],
+      "captionFrames": 36,
+      "read": "Bạn tìm được x chưa?"
+    },
+    {
+      "shot": "03.03",
+      "role": "Kể",
+      "text": "Chưa. Nhưng con rồng bên lề có đủ vảy rồi.",
+      "frames": 72,
+      "motionFrames": 72,
+      "fx": [
+        "scribble@0.24"
+      ],
+      "captionFrames": 72
+    },
+    {
+      "shot": "03.04",
+      "role": "Kể",
+      "text": "Tối, mẹ gọi đi rửa bát. Bạn vay thêm một ván.",
+      "frames": 85,
+      "motionFrames": 85,
+      "fx": [
+        "borrow@1.24"
+      ],
+      "captionFrames": 85
+    },
+    {
+      "shot": "03.05",
+      "role": "Kể",
+      "text": "Bốn mươi lăm phút.",
+      "frames": 35,
+      "motionFrames": 35,
+      "fx": [],
+      "captionFrames": 35,
+      "read": "Bốn mươi lăm phút!"
+    },
+    {
+      "role": "Kể",
+      "text": "Bạn vay thêm để tập tỏ tình với Linh, con bạn cùng bàn.",
+      "fx": [
+        "borrow@0.25"
+      ],
+      "frames": 84,
+      "motionFrames": 84,
+      "captionFrames": 84,
+      "shot": "03.06"
+    },
+    {
+      "shot": "03.07",
+      "role": "Mực",
+      "text": "Tui thích…",
+      "frames": 22,
+      "motionFrames": 22,
+      "fx": [],
+      "read": "Tui thích",
+      "captionFrames": 22
+    },
+    {
+      "shot": "03.08",
+      "role": "Linh",
+      "text": "Tui cũng thích ông. Từ năm ngoái rồi.",
+      "frames": 58,
+      "motionFrames": 58,
+      "fx": [
+        "bounce@0.07"
+      ],
+      "captionFrames": 58
+    },
+    {
+      "shot": "03.09",
+      "role": "Kể",
+      "text": "Phí mất mười lăm phút.",
+      "frames": 38,
+      "motionFrames": 38,
+      "fx": [
+        "fail@0.2"
+      ],
+      "captionFrames": 38
+    }
+  ]
+}

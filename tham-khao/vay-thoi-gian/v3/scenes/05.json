@@ -1,0 +1,120 @@
+{
+  "id": "05",
+  "title": "Lễ cưới · Hai cái siết tay",
+  "beats": [
+    {
+      "role": "Kể",
+      "text": "Hồi mới yêu, hai đứa có một mật mã.",
+      "fx": [],
+      "frames": 65,
+      "motionFrames": 65,
+      "captionFrames": 65,
+      "shot": "05.01"
+    },
+    {
+      "role": "Kể",
+      "text": "Bóp tay hai cái, nghĩa là “Em sợ”.",
+      "fx": [
+        "pair@0.13"
+      ],
+      "read": "Bóp tay hai cái, nghĩa là Em sợ.",
+      "frames": 61,
+      "motionFrames": 61,
+      "captionFrames": 61,
+      "shot": "05.02"
+    },
+    {
+      "role": "Kể",
+      "text": "Bóp lại ba cái. “Có anh đây.”",
+      "fx": [
+        "triple@0.11"
+      ],
+      "read": "Bóp lại ba cái. Có anh đây.",
+      "frames": 59,
+      "motionFrames": 59,
+      "captionFrames": 59,
+      "shot": "05.03"
+    },
+    {
+      "role": "Kể",
+      "text": "Ngày cưới, vừa bước vào lễ đường, Linh bóp tay bạn hai cái.",
+      "fx": [
+        "pair@1.1"
+      ],
+      "frames": 88,
+      "motionFrames": 88,
+      "captionFrames": 88,
+      "shot": "05.04"
+    },
+    {
+      "role": "Kể",
+      "text": "Đúng lúc ấy, máy lấy bốn tiếng đầu tiên.",
+      "fx": [
+        "charge@0"
+      ],
+      "frames": 73,
+      "motionFrames": 73,
+      "captionFrames": 73,
+      "shot": "05.05"
+    },
+    {
+      "role": "Kể",
+      "text": "Bạn vẫn đi. Vẫn cười. Ai hỏi gì cũng gật.",
+      "fx": [],
+      "frames": 74,
+      "motionFrames": 74,
+      "captionFrames": 74,
+      "shot": "05.06"
+    },
+    {
+      "role": "Kể",
+      "text": "Đấy là chế độ tự động. Bạn chẳng nhớ gì cả.",
+      "fx": [],
+      "frames": 76,
+      "motionFrames": 76,
+      "captionFrames": 76,
+      "shot": "05.07"
+    },
+    {
+      "role": "Kể",
+      "text": "Lúc bạn tỉnh lại, khách về hết rồi.",
+      "fx": [
+        "wake@0"
+      ],
+      "frames": 56,
+      "motionFrames": 56,
+      "captionFrames": 56,
+      "shot": "05.08"
+    },
+    {
+      "role": "Mực",
+      "text": "Sao tay em đỏ thế?",
+      "fx": [],
+      "frames": 47,
+      "motionFrames": 47,
+      "captionFrames": 44,
+      "shot": "05.09"
+    },
+    {
+      "role": "Linh",
+      "text": "Em tưởng anh không thấy… nên em cứ bóp hoài.",
+      "fx": [],
+      "read": "Em tưởng anh không thấy... nên em cứ bóp hoài.",
+      "frames": 97,
+      "motionFrames": 97,
+      "captionFrames": 81,
+      "shot": "05.10"
+    },
+    {
+      "role": "Kể",
+      "text": "Bạn bóp lại ba cái. Linh khóc.",
+      "fx": [
+        "triple@0.36"
+      ],
+      "frames": 75,
+      "motionFrames": 75,
+      "captionFrames": 64,
+      "shot": "05.11"
+    }
+  ]
+}

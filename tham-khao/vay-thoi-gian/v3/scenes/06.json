@@ -1,0 +1,90 @@
+{
+  "id": "06",
+  "title": "Lần thu thứ hai · Tiếng khóc đầu tiên",
+  "beats": [
+    {
+      "shot": "06.01",
+      "role": "Kể",
+      "text": "Hai năm sau. Phòng sinh.",
+      "frames": 52,
+      "motionFrames": 52,
+      "fx": [],
+      "captionFrames": 52
+    },
+    {
+      "shot": "06.02",
+      "role": "Kể",
+      "text": "Lần này bạn đã nhờ mẹ quay sẵn.",
+      "frames": 56,
+      "motionFrames": 56,
+      "fx": [
+        "tap@0.76"
+      ],
+      "captionFrames": 56
+    },
+    {
+      "shot": "06.03",
+      "role": "Mực",
+      "text": "Mẹ ơi, con thấy đầu con bé rồi. Nó có…",
+      "frames": 110,
+      "motionFrames": 110,
+      "fx": [
+        "charge@2.32"
+      ],
+      "read": "Mẹ ơi, con thấy đầu con bé rồi. Nó có...",
+      "captionFrames": 74
+    },
+    {
+      "shot": "06.04",
+      "role": "Mực",
+      "text": "…tóc.",
+      "frames": 21,
+      "motionFrames": 21,
+      "fx": [
+        "wake@0"
+      ],
+      "read": "Tóc.",
+      "captionFrames": 20
+    },
+    {
+      "shot": "06.05",
+      "role": "Kể",
+      "text": "Con bé đã nằm gọn trong tay bạn. Ngủ rồi.",
+      "frames": 79,
+      "motionFrames": 79,
+      "fx": [],
+      "captionFrames": 79
+    },
+    {
+      "shot": "06.06",
+      "role": "Kể",
+      "text": "Đêm ấy bạn nghe tiếng con khóc lần đầu, qua loa điện thoại.",
+      "frames": 90,
+      "motionFrames": 90,
+      "fx": [
+        "baby@0.58"
+      ],
+      "captionFrames": 90
+    },
+    {
+      "shot": "06.07",
+      "role": "Kể",
+      "text": "Mẹ bạn ngồi bên cạnh. Bà cứ tua đi tua lại một đoạn.",
+      "frames": 86,
+      "motionFrames": 86,
+      "fx": [
+        "rewind@0.75"
+      ],
+      "captionFrames": 86
+    },
+    {
+      "shot": "06.08",
+      "role": "Mẹ",
+      "text": "Khúc này nè. Nó nắm tay con.",
+      "frames": 69,
+      "motionFrames": 69,
+      "fx": [],
+      "captionFrames": 65
+    }
+  ]
+}

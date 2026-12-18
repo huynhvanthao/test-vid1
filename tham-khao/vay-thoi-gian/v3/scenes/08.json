@@ -1,0 +1,241 @@
+{
+  "id": "08",
+  "title": "Lớp Một và lần đầu được hát chính",
+  "beats": [
+    {
+      "role": "Kể",
+      "text": "Ngày vào lớp Một, Bông dặn bạn từ tối hôm trước.",
+      "fx": [],
+      "frames": 80,
+      "motionFrames": 80,
+      "captionFrames": 80,
+      "shot": "08.01"
+    },
+    {
+      "role": "Bông",
+      "text": "Mai ba dắt con vô tới bàn nha. Con chưa quen ai hết.",
+      "fx": [],
+      "frames": 97,
+      "motionFrames": 97,
+      "captionFrames": 96,
+      "shot": "08.02"
+    },
+    {
+      "role": "Kể",
+      "text": "Sáng ra, ngay cổng trường…",
+      "fx": [
+        "charge@0.62"
+      ],
+      "read": "Sáng ra, ngay cổng trường...",
+      "frames": 49,
+      "motionFrames": 49,
+      "captionFrames": 48,
+      "shot": "08.03"
+    },
+    {
+      "role": "Bông",
+      "text": "Ba có ăn hành không?",
+      "fx": [],
+      "frames": 42,
+      "motionFrames": 42,
+      "captionFrames": 40,
+      "shot": "08.04"
+    },
+    {
+      "role": "Kể",
+      "text": "Lần này con bé tự buông tay bạn.",
+      "fx": [],
+      "frames": 60,
+      "motionFrames": 60,
+      "captionFrames": 58,
+      "shot": "08.05"
+    },
+    {
+      "role": "Kể",
+      "text": "Nó đi một mình dọc hành lang. Vừa đi vừa tập nói.",
+      "fx": [
+        "shoe@0.5285",
+        "shoe@0.8190",
+        "shoe@1.1095",
+        "shoe@1.4000",
+        "shoe@1.6905",
+        "shoe@1.9810",
+        "shoe@2.2715",
+        "shoe@2.8000"
+      ],
+      "frames": 88,
+      "motionFrames": 88,
+      "captionFrames": 88,
+      "shot": "08.06"
+    },
+    {
+      "role": "Bông",
+      "text": "Chào bạn. Mình là Bông. Mình… ngồi đây được không?",
+      "fx": [],
+      "read": "Chào bạn... Mình là Bông. Mình ngồi đây được không?",
+      "frames": 95,
+      "motionFrames": 95,
+      "captionFrames": 83,
+      "shot": "08.07"
+    },
+    {
+      "role": "Kể",
+      "text": "Bốn tiếng sau, bạn đứng ngoài cửa lớp.",
+      "fx": [
+        "wake@0"
+      ],
+      "frames": 67,
+      "motionFrames": 67,
+      "captionFrames": 67,
+      "shot": "08.08"
+    },
+    {
+      "role": "Bông",
+      "text": "Con có bạn rồi. Ba khỏi lo.",
+      "fx": [],
+      "frames": 69,
+      "motionFrames": 69,
+      "captionFrames": 63,
+      "shot": "08.09"
+    },
+    {
+      "role": "Kể",
+      "text": "Một năm sau, Bông được chọn hát chính. Nó giấu cả mẹ để khoe với bạn đầu tiên.",
+      "fx": [],
+      "frames": 131,
+      "motionFrames": 131,
+      "captionFrames": 131,
+      "shot": "08.10"
+    },
+    {
+      "role": "Kể",
+      "text": "Bạn vừa về tới nhà, nó chạy ra.",
+      "fx": [
+        "charge@0.32",
+        "shoe@0.5326",
+        "shoe@0.8750",
+        "shoe@1.2174",
+        "shoe@1.7000"
+      ],
+      "frames": 59,
+      "motionFrames": 59,
+      "captionFrames": 59,
+      "shot": "08.11"
+    },
+    {
+      "role": "Bông",
+      "text": "Ba… có ăn hành không?",
+      "fx": [],
+      "read": "Ba... có ăn hành không?",
+      "frames": 50,
+      "motionFrames": 50,
+      "captionFrames": 44,
+      "shot": "08.12"
+    },
+    {
+      "role": "Kể",
+      "text": "Bông gấp tờ giấy lại. Lủi thủi về phòng.",
+      "fx": [
+        "paper@0.21",
+        "shoe@0.7100",
+        "shoe@0.9825",
+        "shoe@1.2550",
+        "shoe@1.5275",
+        "shoe@1.8000",
+        "shoe@2.2400"
+      ],
+      "frames": 70,
+      "motionFrames": 70,
+      "captionFrames": 70,
+      "shot": "08.13"
+    },
+    {
+      "role": "Kể",
+      "text": "Nó đặt con gấu lên ghế của bạn.",
+      "fx": [],
+      "frames": 55,
+      "motionFrames": 55,
+      "captionFrames": 55,
+      "shot": "08.14"
+    },
+    {
+      "role": "Bông",
+      "text": "Ba ơi! Cô chọn con hát chính rồi!",
+      "fx": [],
+      "frames": 68,
+      "motionFrames": 68,
+      "captionFrames": 66,
+      "shot": "08.15"
+    },
+    {
+      "role": "Kể",
+      "text": "Rồi nó đổi ghế.",
+      "fx": [
+        "cloth@0.1"
+      ],
+      "frames": 38,
+      "motionFrames": 38,
+      "captionFrames": 38,
+      "shot": "08.16"
+    },
+    {
+      "role": "Bông",
+      "text": "Thiệt hả? Con gái ba giỏi quá vậy!",
+      "fx": [],
+      "frames": 85,
+      "motionFrames": 85,
+      "captionFrames": 74,
+      "shot": "08.17"
+    },
+    {
+      "role": "Kể",
+      "text": "Bốn tiếng sau, bạn gõ cửa.",
+      "fx": [
+        "wake@0",
+        "knock@0.51"
+      ],
+      "frames": 53,
+      "motionFrames": 53,
+      "captionFrames": 53,
+      "shot": "08.18"
+    },
+    {
+      "role": "Mực",
+      "text": "Hồi nãy con định khoe ba cái gì?",
+      "fx": [],
+      "frames": 55,
+      "motionFrames": 55,
+      "captionFrames": 52,
+      "shot": "08.19"
+    },
+    {
+      "role": "Bông",
+      "text": "Dạ thôi. Con kể rồi.",
+      "fx": [],
+      "frames": 63,
+      "motionFrames": 63,
+      "captionFrames": 49,
+      "shot": "08.20"
+    },
+    {
+      "role": "Kể",
+      "text": "Hôm biểu diễn, bạn ngồi hàng đầu. Bông quên câu đầu tiên.",
+      "fx": [],
+      "frames": 90,
+      "motionFrames": 90,
+      "captionFrames": 90,
+      "shot": "08.21"
+    },
+    {
+      "role": "Kể",
+      "text": "Bạn hát nhép. Con bé nhìn thấy, hát tiếp được ngay.",
+      "fx": [
+        "tune@0.18"
+      ],
+      "frames": 92,
+      "motionFrames": 92,
+      "captionFrames": 92,
+      "shot": "08.22"
+    }
+  ]
+}

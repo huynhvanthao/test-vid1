@@ -1,0 +1,62 @@
+{
+  "id": "02",
+  "title": "Cái nút bên cạnh chữ báo lại",
+  "beats": [
+    {
+      "shot": "02.01",
+      "role": "Kể",
+      "text": "Chuyện bắt đầu hồi bạn mười tám tuổi.",
+      "frames": 53,
+      "motionFrames": 53,
+      "fx": [
+        "rewind@0.03",
+        "alarm@0.5"
+      ],
+      "captionFrames": 53
+    },
+    {
+      "shot": "02.02",
+      "role": "Kể",
+      "text": "Sáu giờ sáng. Điện thoại hỏi bạn có muốn vay mười lăm phút của tương lai không.",
+      "frames": 112,
+      "motionFrames": 112,
+      "fx": [
+        "ping@0.32"
+      ],
+      "captionFrames": 112
+    },
+    {
+      "shot": "02.03",
+      "role": "Kể",
+      "text": "Bạn bấm. Quạt ngừng quay. Con muỗi đứng im giữa không trung.",
+      "frames": 95,
+      "motionFrames": 95,
+      "fx": [
+        "borrow@0.18"
+      ],
+      "captionFrames": 95
+    },
+    {
+      "shot": "02.04",
+      "role": "Kể",
+      "text": "Bạn mất hai giây để xử lý con muỗi.",
+      "frames": 60,
+      "motionFrames": 60,
+      "fx": [
+        "slap@1.42"
+      ],
+      "captionFrames": 60
+    },
+    {
+      "shot": "02.05",
+      "role": "Kể",
+      "text": "Mười bốn phút năm mươi tám giây còn lại, bạn ngủ.",
+      "frames": 77,
+      "motionFrames": 77,
+      "fx": [
+        "drop@2.1"
+      ],
+      "captionFrames": 76
+    }
+  ]
+}

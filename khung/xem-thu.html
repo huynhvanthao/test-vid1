@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VŨ TRỤ MỰC · Tập mẫu</title>
+<style>
+*{box-sizing:border-box}body{background:#0b0e17;color:#f2f5ff;margin:0;font:15px/1.45 -apple-system,BlinkMacSystemFont,Arial,sans-serif}main{max-width:1720px;margin:auto;padding:2.4vw 3vw}
+header,.controls,.row,.tools{display:flex;align-items:center;gap:16px}header{margin-bottom:24px}b{color:#61f4d7;font-weight:850;letter-spacing:.06em}h1{font-size:clamp(17px,1.6vw,25px);font-weight:600;margin:0}header b{padding-right:20px;border-right:1px solid #3f4554;white-space:nowrap}small,.stamp{color:#a8b2c8;font-variant-numeric:tabular-nums}small{margin-left:auto;white-space:nowrap}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,25%);gap:24px}
+#stage{background:#050716;border-radius:15px;overflow:hidden}#screen{aspect-ratio:16/9;cursor:pointer;display:grid;place-items:center}#screen:fullscreen{background:black}svg{display:block;width:100%;max-height:100vh}
+.controls{padding:16px;background:#191e2d;gap:11px;font-size:13px}
+button{font:inherit;cursor:pointer;border:none;color:inherit;background:none;text-align:left;border-radius:8px;padding:9px 11px}button:hover{background:#263146}button:focus-visible{outline:2px solid #61f4d7}
+#play{background:#63efd3;color:#0e1d23;text-align:center;width:76px;font-weight:700}
+input{min-width:30px;flex:1;accent-color:#61f4d7;cursor:pointer}
+aside{border-left:1px solid #282f42;padding-left:18px}h2{font-size:17px;margin:0 0 12px}
+#menu{max-height:calc(100vh - 157px);overflow:auto}#menu button{display:grid;grid-template-columns:27px 1fr 44px;gap:7px;width:100%;align-items:baseline;padding:13px 9px;font-size:14px;margin:2px 0}#menu b{color:#8595ae}.stamp{font-size:12px;text-align:right}
+button.active,#menu button.active{background:#143537;color:#7dffe2}#menu button.active b{color:inherit}
+#lines{display:flex;flex-wrap:wrap;gap:6px}#lines button{background:#171c2a;font-size:14px;padding:8px 13px}#lines button:hover,#lines .active{background:#293448}#lines .active{box-shadow:inset 0 0 0 1px #64f4d3}
+#lines b{margin-right:9px;font-weight:500;font-size:12px;font-variant-numeric:tabular-nums}
+.tools{flex-wrap:wrap;gap:8px;margin:20px 0 12px}.tools button{font-size:13px;background:#1a2130}.tools button.on{color:#61f4d7}.tools strong{flex:1}
+@media(max-width:960px){.layout{grid-template-columns:1fr}aside{padding:0;border:none}small{display:none}.controls{gap:6px;padding:8px}.tools{flex-wrap:wrap}#menu{max-height:none}header{margin-top:15px}}
+</style>
+</head>
+<body><main>
+<header><b>VŨ TRỤ MỰC</b><h1>Tập mẫu</h1><small>2 cảnh　·　<span id="total">00:05</span></small></header>
+<div class="layout"><section><div id="stage">
+<div id="screen"></div>
+<div class="controls"><button id="play">Phát</button><span id="now">00:00</span><input type="range" aria-label="Tua phim" id="seek" value="0" min="0" max="5.433333333333334" step=".01"><span id="end">00:05</span><button id="full" aria-label="Toàn màn hình">⛶</button></div>
+</div>
+<div class="tools"><strong id="current"></strong><button id="back" title="Lùi một khung (←)">−1 hình</button><button id="next" title="Tiến một khung (→)">+1 hình</button><button id="loop">Lặp cảnh</button><button id="copy">Chép mã đoạn</button></div>
+<div id="lines"></div></section>
+<aside><h2>Chọn cảnh</h2><div id="menu"></div></aside>
+</div></main>
+<script src="assets/preview-audio.js"></script>
+<script src="tools/player.js"></script>
+<script src="assets/film.js"></script>
+<script>
+const $=id=>document.getElementById(id), audio=makePlayer()
+const fmt=t=>new Date(t*1000).toISOString().slice(14,19)
+$('seek').max=filmDuration
+$('total').textContent=$('end').textContent=fmt(filmDuration)
+let selected,beat,repeatScene=false,prev=-1
+function jump(t){
+ audio.currentTime=t;sync(true)
+}
+function control(){if(audio.paused) audio.play().catch(()=>alert('Chạy npm run audio rồi mở lại trang.'));else audio.pause()}
+function sync(force=false){
+ let t=audio.currentTime
+ if(!force&&repeatScene&&selected&&t>=selected.start+selected.duration){audio.currentTime=selected.start;t=selected.start}
+ if(!force&&Math.floor(t*30+.0001)===prev)return
+ prev=Math.floor(t*30+.0001)
+ drawTime(t)
+ $('seek').value=t;$('now').textContent=fmt(t)
+ let {scene,b}=locate(t)
+ if(selected!==scene){
+   selected=scene
+   document.querySelectorAll('#menu button').forEach((el,i)=>el.classList.toggle('active',film[i]===selected))
+   $('lines').replaceChildren(...scene.beats.map(q=>{
+     const el=document.createElement('button')
+     const tag=document.createElement('b');tag.textContent=q.code+' · '+q.role;el.append(tag,q.text)
+     el.onclick=()=>jump(q.start)
+     return el
+   }))
+ }
+ if(b!==beat){
+   beat=b;$('current').textContent=b.code+'　'+scene.title.replace('Hook: ','')
+   document.querySelectorAll('#lines button').forEach((el,i)=>el.classList.toggle('active',scene.beats[i]===b))
+ }
+}
+for(const s of film){
+ const el=document.createElement('button')
+ el.innerHTML='<b></b><span></span><span class="stamp"></span>';el.children[0].textContent=s.id;el.children[1].textContent=s.title;el.children[2].textContent=fmt(s.start)
+ el.onclick=()=>jump(s.start);$('menu').append(el)
+}
+$('play').onclick=$('screen').onclick=control
+$('seek').oninput=()=>jump(Number($('seek').value))
+$('full').onclick=()=>$('screen').requestFullscreen()
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText('Cảnh '+beat.code+' — '+beat.text);$('copy').textContent='Đã chép '+beat.code;setTimeout(()=>$('copy').textContent='Chép mã đoạn',1500)}catch{prompt('Mã đoạn',beat.code)}}
+$('loop').onclick=()=>{audio.reschedule();$('loop').classList.toggle('on',repeatScene=!repeatScene);$('loop').textContent=repeatScene?'Đang lặp':'Lặp cảnh'}
+audio.onplay=()=>$('play').textContent='Dừng'
+audio.onpause=()=>$('play').textContent='Phát'
+audio.onended=()=>{if(repeatScene){jump(selected.start);control()}}
+function stepFrame(dir){
+ audio.pause()
+ const index=Math.floor(audio.currentTime*30+.0001)+dir
+ jump(Math.max(0,Math.min(index/30,filmDuration-1/30)))
+}
+$('back').onclick=()=>stepFrame(-1)
+$('next').onclick=()=>stepFrame(1)
+document.onkeydown=e=>{
+ if(e.code==='Space'&&!e.repeat){e.preventDefault();control()}
+ if(e.code==='ArrowLeft'||e.code==='ArrowRight'){e.preventDefault();stepFrame(e.code==='ArrowLeft'?-1:1)}
+}
+function tick(){if(!audio.paused)sync();requestAnimationFrame(tick)}
+sync(true);tick()
+function jumpToCode(){
+ const target=film.flatMap(s=>s.beats).find(b=>b.code===location.hash.slice(1))
+ if(target)jump(target.start)
+}
+
+window.onhashchange=jumpToCode
+jumpToCode()
+</script></body></html>

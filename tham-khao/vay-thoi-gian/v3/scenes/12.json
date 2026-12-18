@@ -1,0 +1,65 @@
+{
+  "id": "12",
+  "title": "Lần thứ mười hai",
+  "beats": [
+    {
+      "shot": "12.01",
+      "role": "Bông",
+      "text": "Con có cách này. Hồi con sợ, ba hay làm cho con.",
+      "frames": 150,
+      "motionFrames": 150,
+      "fx": [
+        "paper@0.76"
+      ],
+      "captionFrames": 90
+    },
+    {
+      "shot": "12.02",
+      "role": "Mẹ",
+      "text": "Cách gì?",
+      "frames": 60,
+      "motionFrames": 60,
+      "fx": [],
+      "captionFrames": 28
+    },
+    {
+      "shot": "12.03",
+      "role": "Bông",
+      "text": "Mình hát. Bà nhép theo con nha.",
+      "frames": 90,
+      "motionFrames": 90,
+      "fx": [
+        "paper@0.09"
+      ],
+      "captionFrames": 53
+    },
+    {
+      "shot": "12.04",
+      "role": "Bông",
+      "text": "Bà đừng cười. Con hay quên câu đầu lắm.",
+      "frames": 90,
+      "motionFrames": 90,
+      "fx": [],
+      "captionFrames": 74
+    },
+    {
+      "shot": "12.05",
+      "role": "Bông",
+      "text": "Ba ơi…",
+      "frames": 165,
+      "motionFrames": 165,
+      "fx": [],
+      "read": "Ba ơi!",
+      "captionFrames": 25
+    },
+    {
+      "shot": "12.06",
+      "role": "Bông",
+      "text": "Ba có ăn hành không?",
+      "frames": 45,
+      "motionFrames": 45,
+      "fx": [],
+      "captionFrames": 40
+    }
+  ]
+}

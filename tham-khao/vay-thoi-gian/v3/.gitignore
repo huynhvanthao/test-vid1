@@ -1,0 +1,8 @@
+node_modules/
+out/
+assets/gsap.min.js
+assets/mix.wav
+assets/film.js
+.hyperframes/
+.DS_Store
+assets/preview-audio.js

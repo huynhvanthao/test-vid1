@@ -1,0 +1,81 @@
+{
+  "id": "10",
+  "title": "Mười một lần",
+  "beats": [
+    {
+      "shot": "10.01",
+      "role": "Bông",
+      "text": "Ba có ăn hành không?",
+      "frames": 36,
+      "motionFrames": 36,
+      "fx": [],
+      "captionFrames": 36
+    },
+    {
+      "shot": "10.02",
+      "role": "Kể",
+      "text": "Bạn gật.",
+      "frames": 26,
+      "motionFrames": 26,
+      "fx": [
+        "tick@0.35"
+      ],
+      "captionFrames": 25
+    },
+    {
+      "shot": "10.03",
+      "role": "Kể",
+      "text": "Bông kéo ghế ngồi xuống cạnh bà.",
+      "frames": 53,
+      "motionFrames": 53,
+      "fx": [
+        "cloth@0.3"
+      ],
+      "captionFrames": 53
+    },
+    {
+      "shot": "10.04",
+      "role": "Bông",
+      "text": "Bà chờ con tí nha.",
+      "frames": 45,
+      "motionFrames": 45,
+      "fx": [],
+      "captionFrames": 45
+    },
+    {
+      "shot": "10.05",
+      "role": "Kể",
+      "text": "Cứ một lát nó lại hỏi. Lần thứ năm. Thứ tám.",
+      "frames": 80,
+      "motionFrames": 80,
+      "fx": [
+        "mark@0.03",
+        "mark@0.54",
+        "mark@1.08",
+        "mark@1.62",
+        "mark@2.16"
+      ],
+      "captionFrames": 80
+    },
+    {
+      "shot": "10.06",
+      "role": "Kể",
+      "text": "Lần thứ mười một, bạn vẫn gật.",
+      "frames": 53,
+      "motionFrames": 53,
+      "fx": [
+        "mark@0.44"
+      ],
+      "captionFrames": 53
+    },
+    {
+      "shot": "10.07",
+      "role": "Kể",
+      "text": "Còn bốn mươi ba giây.",
+      "frames": 42,
+      "motionFrames": 42,
+      "fx": [],
+      "captionFrames": 39
+    }
+  ]
+}

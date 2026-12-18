@@ -1,0 +1,73 @@
+{
+  "id": "11",
+  "title": "Bà cũng sợ",
+  "beats": [
+    {
+      "shot": "11.01",
+      "role": "Mẹ",
+      "text": "Bông này. Con cứ nói đi. Ba con nghe được mà.",
+      "frames": 150,
+      "motionFrames": 150,
+      "fx": [
+        "cloth@0.24"
+      ],
+      "captionFrames": 82
+    },
+    {
+      "role": "Bông",
+      "text": "Hồi con khoe con được hát chính, ba cũng nhìn con như vậy đó bà.",
+      "fx": [],
+      "frames": 150,
+      "motionFrames": 150,
+      "captionFrames": 101,
+      "shot": "11.02"
+    },
+    {
+      "shot": "11.03",
+      "role": "Mẹ",
+      "text": "Ừ. Thế bà cháu mình chờ.",
+      "frames": 90,
+      "motionFrames": 90,
+      "fx": [
+        "cloth@0.58"
+      ],
+      "captionFrames": 48
+    },
+    {
+      "shot": "11.04",
+      "role": "Bông",
+      "text": "Bà có sợ mai mổ không?",
+      "frames": 72,
+      "motionFrames": 72,
+      "fx": [],
+      "captionFrames": 48
+    },
+    {
+      "shot": "11.05",
+      "role": "Mẹ",
+      "text": "Có chứ.",
+      "frames": 48,
+      "motionFrames": 48,
+      "fx": [],
+      "captionFrames": 26
+    },
+    {
+      "shot": "11.06",
+      "role": "Bông",
+      "text": "Sao hồi nãy bà nói với ba là không?",
+      "frames": 78,
+      "motionFrames": 78,
+      "fx": [],
+      "captionFrames": 63
+    },
+    {
+      "shot": "11.07",
+      "role": "Mẹ",
+      "text": "Thì hồi nãy ba con còn sợ hơn bà.",
+      "frames": 102,
+      "motionFrames": 102,
+      "fx": [],
+      "captionFrames": 62
+    }
+  ]
+}

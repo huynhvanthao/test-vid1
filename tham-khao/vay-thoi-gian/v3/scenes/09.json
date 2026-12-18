@@ -1,0 +1,68 @@
+{
+  "id": "09",
+  "title": "Bốn tiếng cuối · Ca trực đêm",
+  "beats": [
+    {
+      "shot": "09.01",
+      "role": "Kể",
+      "text": "Năm Bông lên tám, mẹ bạn nằm viện.",
+      "frames": 53,
+      "motionFrames": 53,
+      "fx": [],
+      "captionFrames": 53
+    },
+    {
+      "shot": "09.02",
+      "role": "Kể",
+      "text": "Đêm nào bạn cũng tới gọt táo. Đêm nào mẹ cũng chê chua.",
+      "frames": 94,
+      "motionFrames": 94,
+      "fx": [
+        "bowl@0.13",
+        "bowl@1.09",
+        "bowl@2.05"
+      ],
+      "captionFrames": 94
+    },
+    {
+      "shot": "09.03",
+      "role": "Mẹ",
+      "text": "Bữa nay cho mẹ nắm tay con tí.",
+      "frames": 63,
+      "motionFrames": 63,
+      "fx": [],
+      "captionFrames": 63
+    },
+    {
+      "shot": "09.04",
+      "role": "Kể",
+      "text": "Bạn đưa tay ra.",
+      "frames": 35,
+      "motionFrames": 35,
+      "fx": [
+        "cloth@0.06"
+      ],
+      "captionFrames": 35
+    },
+    {
+      "role": "Kể",
+      "text": "Hai mươi hai năm trước, bạn vay từng mười lăm phút. Giờ còn nợ bốn tiếng.",
+      "fx": [],
+      "frames": 112,
+      "motionFrames": 112,
+      "captionFrames": 112,
+      "shot": "09.05"
+    },
+    {
+      "shot": "09.06",
+      "role": "Kể",
+      "text": "Hóa ra người ta đến lấy tối nay.",
+      "frames": 63,
+      "motionFrames": 63,
+      "fx": [
+        "charge@0.94"
+      ],
+      "captionFrames": 57
+    }
+  ]
+}
